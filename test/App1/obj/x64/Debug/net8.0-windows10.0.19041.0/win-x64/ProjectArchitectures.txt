@@ -1,0 +1,1 @@
+D:\Test\Speechify\test\App1\App1.csproj;x64
